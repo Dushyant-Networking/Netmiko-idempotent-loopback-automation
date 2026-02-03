@@ -1,0 +1,15 @@
+commands:
+  R1:
+   - interface loopback10
+   - ip address 10.10.10.1 255.255.255.0
+   - description AUTOMATION_LOOPBACK
+      
+  R2:
+   - interface loopback10
+   - ip address 10.10.10.2 255.255.255.0
+   - description AUTOMATION_LOOPBACK
+
+  R3:
+   - interface loopback10
+   - ip address 10.10.10.3 255.255.255.0
+   - description AUTOMATION_LOOPBACK

@@ -1,0 +1,18 @@
+routers:
+ - name: R1
+   device_type: cisco_ios
+   host: 192.168.202.30
+   username: admin
+   password: admin123
+
+ - name: R2
+   device_type: cisco_ios
+   host: 192.168.202.29
+   username: admin1
+   password: admin456
+
+ - name: R3
+   device_type: cisco_ios
+   host: 192.168.202.31
+   username: admin2
+   password: admin789
